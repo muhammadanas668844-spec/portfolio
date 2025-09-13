@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Anas - Full Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#home" class="logo">Muhammad Anas</a>
+            <div class="nav-content">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span id="theme-icon">🌙</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Muhammad Anas</h1>
+            <p class="subtitle">Full Stack Developer</p>
+            <p class="description">I build modern web applications that solve real problems. Currently studying Computer Science at NED University while working on freelance projects.</p>
+            <a href="#projects" class="cta-button">
+                <span>Check out my work</span>
+                <span>→</span>
+            </a>
+        </div>
+    </section>
+
+    <main>
+        <section id="about" class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                
+                <div>
+                    <p>Hey there! I'm a Computer Science student at NED University who loves turning ideas into digital reality. I've been coding for a couple of years now, and what started as curiosity has turned into a real passion for building things that people actually use.</p>
+                    
+                    <p>When I'm not buried in textbooks, you'll find me working on freelance projects or experimenting with new technologies. I believe the best way to learn is by doing, so I'm always working on something new.</p>
+                    
+                    <div class="experience-section">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary); font-weight: 600;">What I've been up to</h3>
+                        <div class="experience-item">
+                            <div class="experience-title">Freelance Web Developer</div>
+                            <div class="experience-company">Fiverr • 2024-Present</div>
+                            <p style="margin-top: 8px; font-size: 15px; color: var(--text-secondary); line-height: 1.6;">I've been helping small businesses and entrepreneurs bring their ideas to life online. From simple landing pages to more complex web applications, I enjoy the challenge of making each project unique. The feedback has been great, and I've built some lasting relationships with repeat clients.</p>
+                        </div>
+                    </div>
+
+                    <h3 style="margin: 32px 0 16px 0; color: var(--text-primary); font-weight: 600;">My Journey</h3>
+                    <div style="margin-bottom: 16px; padding: 16px; background: var(--bg-secondary); border-radius: 12px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--primary-color);">Bachelor's in Computer Science</strong><br>
+                        <span style="color: var(--text-secondary); font-size: 14px;">NED University (2022-2026)</span>
+                        <p style="margin-top: 8px; font-size: 14px; color: var(--text-secondary);">Learning the fundamentals and diving deep into algorithms, data structures, and software engineering principles.</p>
+                    </div>
+                    <div style="margin-bottom: 24px; padding: 16px; background: var(--bg-secondary); border-radius: 12px; border: 1px solid var(--border-color);">
+                        <strong style="color: var(--primary-color);">FSc in Pre Engineering</strong><br>
+                        <span style="color: var(--text-secondary); font-size: 14px;">Commerce College (2020-2022)</span>
+                        <p style="margin-top: 8px; font-size: 14px; color: var(--text-secondary);">Built a strong foundation in mathematics and physics that helps me approach problems systematically.</p>
+                    </div>
+
+                    <h3 style="margin: 32px 0 16px 0; color: var(--text-primary); font-weight: 600;">Learning & Certifications</h3>
+                    <div class="certification-grid">
+                        <div class="cert-item">
+                            <strong>JavaScript Fundamentals</strong><br>
+                            <small style="color: var(--text-secondary);">Udemy</small>
+                        </div>
+                        <div class="cert-item">
+                            <strong>Modern HTML & CSS</strong><br>
+                            <small style="color: var(--text-secondary);">Scrimba</small>
+                        </div>
+                        <div class="cert-item">
+                            <strong>Python Programming</strong><br>
+                            <small style="color: var(--text-secondary);">Self-taught</small>
+                        </div>
+                        <div class="cert-item">
+                            <strong>React Development</strong><br>
+                            <small style="color: var(--accent-color);">Currently Learning</small>
+                        </div>
+                    </div>
+                    
+                    <h3 style="margin: 32px 0 16px 0; color: var(--text-primary); font-weight: 600;">Technologies I Work With</h3>
+                    <div class="skills">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">React</div>
+                        <div class="skill-tag">Node.js</div>
+                        <div class="skill-tag">Python</div>
+                        <div class="skill-tag">WordPress</div>
+                        <div class="skill-tag">Git</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container">
+            <h2 class="section-title">Some Things I've Built</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">Interactive Portfolio</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Animated Portfolio Website</h3>
+                        <p class="project-description">This project was my first deep dive into GSAP animations. I wanted to create something that felt alive and engaging while still being professional. The result was a portfolio that tells a story as you scroll through it.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">GSAP</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Solar Energy Site</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Solar Energy Business Website</h3>
+                        <p class="project-description">Built this for a local solar company that needed a modern online presence. Focused on making it easy for customers to understand their services and get quotes. The client loved the clean design and mobile responsiveness.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">WordPress</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Nike Clone</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Nike Landing Page Clone</h3>
+                        <p class="project-description">One of my favorite projects to practice modern CSS techniques. I challenged myself to recreate Nike's iconic design language while adding my own subtle improvements. Great exercise in attention to detail.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Sign Language App</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sign Language Recognition</h3>
+                        <p class="project-description">This was my first venture into computer vision. I wanted to build something that could actually help people communicate better. It's still a work in progress, but the initial results are promising.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Machine Learning</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Social App</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Social Media Clone</h3>
+                        <p class="project-description">My first React project where I built a simplified version of a social media app. Learned a lot about state management and component architecture. Still working on adding more features!</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Business Tracker</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Lead Management Tool</h3>
+                        <p class="project-description">Built this for a friend who runs a small business and was struggling to keep track of potential customers. Simple but effective - saves them hours every week.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Security Tool</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Password Generator</h3>
+                        <p class="project-description">Everyone needs strong passwords, so I built this tool to make it easier. Added features like custom length and character types based on feedback from friends and family.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                      
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">Streaming Clone</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Disney+ Interface Clone</h3>
+                        <p class="project-description">Challenged myself to recreate the smooth, polished feel of Disney+'s interface. This project taught me a lot about creating engaging user experiences and attention to micro-interactions.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                      
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <h3>Drop me a line</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 24px; font-size: 15px;">Have a project in mind? Want to collaborate? Or just want to chat about tech? I'd love to hear from you!</p>
+                        <form>
+                            <div class="form-group">
+                                <label for="name">Your name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">What's on your mind?</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project, idea, or just say hi!"></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send message</button>
+                        </form>
+                    </div>
+                    <div class="contact-info">
+                        <h3>Other ways to reach me</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">✉</div>
+                            <div>
+                                <strong>Email</strong><br>
+                                <span style="color: var(--text-secondary); font-size: 14px;">muhammadanas668844@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💼</div>
+                            <div>
+                                <strong>LinkedIn</strong><br>
+                                <span style="color: var(--text-secondary); font-size: 14px;">Let's connect professionally</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💻</div>
+                            <div>
+                                <strong>GitHub</strong><br>
+                                <span style="color: var(--text-secondary); font-size: 14px;">github.com/m-anas456</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🗣</div>
+                            <div>
+                                <strong>Languages</strong><br>
+                                <span style="color: var(--text-secondary); font-size: 14px;">English, German, Urdu</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Muhammad Anas. Made with ☕ and lots of late-night coding sessions</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
